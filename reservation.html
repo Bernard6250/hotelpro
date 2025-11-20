@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - M&A Suites Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Payment SDK removed - Kikiapay integration placeholder -->
+    <!-- Kikiapay public key and callback (set by integrator) -->
+    <meta name="kikiapay-public-key" content="b3db73b0c54e11f09ba2017d44a5e0f3">
+    <meta name="kikiapay-callback" content="https://kkiapay-redirect.com">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-hotel"></i>
+                    <span>M&A Suites Hotel</span>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="index.html#chambres">Chambres</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section">
+        <div class="container">
+            <div class="reservation-header">
+                <h1><i class="fas fa-calendar-check"></i> Réserver votre chambre</h1>
+                <p>Complétez le formulaire ci-dessous pour effectuer votre réservation</p>
+            </div>
+
+            <div class="reservation-content">
+                <!-- Formulaire de réservation -->
+                <div class="reservation-form-container">
+                    <form id="reservationForm" class="reservation-form">
+                        <div class="form-step active" id="step1">
+                            <h2>Informations personnelles</h2>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom_complet">Nom complet <span class="required">*</span></label>
+                                    <input type="text" id="nom_complet" name="nom_complet" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telephone">Téléphone <span class="required">*</span></label>
+                                    <input type="tel" id="telephone" name="telephone" required placeholder="+229">
+                                </div>
+                            </div>
+                            <button type="button" class="btn btn-primary" onclick="nextStep(2)">
+                                Suivant <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="form-step" id="step2">
+                            <h2>Détails de la réservation</h2>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="type_chambre">Type de chambre <span class="required">*</span></label>
+                                    <select id="type_chambre" name="type_chambre" required onchange="updateRoomOptions()">
+                                        <option value="">-- Sélectionnez --</option>
+                                        <option value="Standard">Standard - 15 000 FCFA / nuit</option>
+                                        <option value="Luxe">Luxe - 25 000 FCFA / nuit</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="numero_chambre">Numéro de chambre <span class="required">*</span></label>
+                                    <select id="numero_chambre" name="numero_chambre" required disabled>
+                                        <option value="">-- Choisissez d'abord le type --</option>
+                                    </select>
+                                    <small id="chambreStatus" class="form-help"></small>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date_arrivee">Date d'arrivée <span class="required">*</span></label>
+                                    <input type="date" id="date_arrivee" name="date_arrivee" required onchange="calculateTotal()">
+                                </div>
+                                <div class="form-group">
+                                    <label for="date_depart">Date de départ <span class="required">*</span></label>
+                                    <input type="date" id="date_depart" name="date_depart" required onchange="calculateTotal()">
+                                </div>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="btn btn-secondary" onclick="prevStep(1)">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="button" class="btn btn-primary" onclick="nextStep(3)">
+                                    Suivant <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-step" id="step3">
+                            <h2>Récapitulatif de votre réservation</h2>
+                            <div class="reservation-summary">
+                                <div class="summary-item">
+                                    <strong>Nom:</strong>
+                                    <span id="summary_nom"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Email:</strong>
+                                    <span id="summary_email"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Téléphone:</strong>
+                                    <span id="summary_telephone"></span>
+                                </div>
+                                <div class="summary-divider"></div>
+                                <div class="summary-item">
+                                    <strong>Type de chambre:</strong>
+                                    <span id="summary_type"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Numéro de chambre:</strong>
+                                    <span id="summary_numero"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Date d'arrivée:</strong>
+                                    <span id="summary_arrivee"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Date de départ:</strong>
+                                    <span id="summary_depart"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <strong>Nombre de nuits:</strong>
+                                    <span id="summary_nuits"></span>
+                                </div>
+                                <div class="summary-divider"></div>
+                                <div class="summary-item total">
+                                    <strong>Montant total:</strong>
+                                    <span id="summary_total"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-info">
+                                <h3><i class="fas fa-credit-card"></i> Paiement sécurisé</h3>
+                                <p>Le paiement sera traité via Kikiapay une fois l'intégration terminée.</p>
+                                <div class="payment-note">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>Votre réservation sera confirmée immédiatement après le paiement.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-buttons">
+                                <button type="button" class="btn btn-secondary" onclick="prevStep(2)">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="button" class="btn btn-primary btn-large" onclick="handleReservationSubmit(event)">
+                                    <i class="fas fa-lock"></i> Réserver et Payer
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sidebar avec informations -->
+                <div class="reservation-sidebar">
+                    <div class="info-card">
+                        <h3><i class="fas fa-info-circle"></i> Informations utiles</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Check-in: à partir de 14h00</li>
+                            <li><i class="fas fa-check"></i> Check-out: avant 12h00</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi gratuit inclus</li>
+                            <li><i class="fas fa-check"></i> Petit-déjeuner disponible</li>
+                            <li><i class="fas fa-check"></i> Parking gratuit</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone"></i> Besoin d'aide ?</h3>
+                        <p>Notre équipe est disponible 24h/24 pour répondre à vos questions.</p>
+                                            <a href="tel:+22992685330" class="btn btn-outline">
+                            <i class="fas fa-phone"></i> +229 92 68 53 30
+                        </a>
+                    <a href="tel:+23409049278072" class="btn btn-outline" style="margin-top:6px; display:inline-block;">
+                            <i class="fas fa-phone"></i> +234 0904 927 8072
+                        </a>
+                    </div>
+
+                    <div class="info-card room-types">
+                        <h3><i class="fas fa-bed"></i> Nos chambres</h3>
+                        <div class="room-type-item">
+                            <strong>Standard</strong>
+                            <span>15 000 FCFA / nuit</span>
+                            <small>8 chambres disponibles</small>
+                        </div>
+                        <div class="room-type-item">
+                            <strong>Luxe</strong>
+                            <span>25 000 FCFA / nuit</span>
+                            <small>7 chambres disponibles</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-hotel"></i> M&A Suites Hotel</h3>
+                    <p>Le confort et l'élégance à votre portée</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ifangni, Ayétédjou</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+22992685330">+229 92 68 53 30</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+23409049278072">+234 0904 927 8072</a></li>
+                        <li><i class="fas fa-envelope"></i> contact@masuiteshotel.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 M&A Suites Hotel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de confirmation -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content-box">
+            <div class="modal-header">
+                <h2><i class="fas fa-check-circle"></i> Réservation confirmée !</h2>
+            </div>
+            <div class="modal-body">
+                <p>Votre réservation a été enregistrée avec succès.</p>
+                <p>Un email de confirmation vous a été envoyé.</p>
+                <div class="confirmation-details">
+                    <p><strong>Numéro de réservation:</strong> <span id="confirmationId"></span></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button onclick="window.location.href='index.html'" class="btn btn-primary">Retour à l'accueil</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.kikiapay.com/sdk/js/kikiapay.js"></script>
+    <script src="js/reservation.js"></script>
+</body>
+</html>

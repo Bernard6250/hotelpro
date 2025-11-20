@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&A Suites Hotel - Le confort et l'élégance à votre portée</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logo.jpg" alt="M&A Suites Hotel Logo" class="logo-img">
+                    <span>M&A Suites Hotel</span>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="#accueil" class="active">Accueil</a></li>
+                        <li><a href="#chambres">Chambres</a></li>
+                        <li><a href="#restauration">Restauration</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tarifs">Tarifs</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section avec diaporama -->
+    <section id="accueil" class="hero">
+        <div class="slideshow">
+            <div class="slide active" style="background-image: url('IMG-20251116-WA0082.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" style="background-image: url('IMG-20251116-WA0081.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" style="background-image: url('IMG-20251116-WA0078.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" style="background-image: url('IMG-20251116-WA0044.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue à M&A Suites Hotel</h1>
+            <p class="hero-subtitle">Le confort et l'élégance à votre portée</p>
+            <p class="hero-description">Votre destination de détente et de confort à Ifangni, Ayétédjou</p>
+            <a href="reservation.html" class="btn btn-primary btn-large">Réserver maintenant</a>
+        </div>
+        <div class="slideshow-controls">
+            <button class="slide-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slide-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Section de présentation -->
+    <section class="presentation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Découvrez M&A Suites Hotel</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="presentation-content">
+                <div class="presentation-text">
+                    <p>Situé à Ifangni, Ayétédjou, non loin de l'école primaire publique, M&A Suites Hotel est l'endroit idéal pour votre séjour au Bénin. Notre établissement allie confort moderne et hospitalité chaleureuse pour vous offrir une expérience inoubliable.</p>
+                    <p>Que vous voyagiez pour affaires ou pour le plaisir, nos chambres élégamment aménagées et nos services de qualité vous garantissent un séjour des plus agréables. Notre équipe dévouée est à votre disposition 24h/24 pour répondre à tous vos besoins.</p>
+                    <div class="presentation-features">
+                        <div class="feature-item">
+                            <i class="fas fa-bed"></i>
+                            <div>
+                                <h4>15 Chambres</h4>
+                                <p>Standard et Luxe</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-utensils"></i>
+                            <div>
+                                <h4>Restaurant</h4>
+                                <p>Cuisine locale et internationale</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-wifi"></i>
+                            <div>
+                                <h4>Wi-Fi Gratuit</h4>
+                                <p>Dans tout l'hôtel</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Service 24/7</h4>
+                                <p>Réception ouverte jour et nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Chambres -->
+    <section id="chambres" class="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Chambres</h2>
+                <div class="section-divider"></div>
+                <p>Choisissez le confort qui vous convient</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="standa.png" alt="Chambre Standard">
+                        <div class="room-badge">Standard</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Chambre Standard</h3>
+                        <p class="room-description">Confortable et fonctionnelle, notre chambre standard dispose d'un lit double, d'une télévision et du Wi-Fi gratuit. Parfaite pour un séjour agréable.</p>
+                        <div class="room-features">
+                            <div class="feature"><i class="fas fa-bed"></i> Lit double</div>
+                            <div class="feature"><i class="fas fa-tv"></i> TV écran plat</div>
+                            <div class="feature"><i class="fas fa-wifi"></i> Wi-Fi gratuit</div>
+                            <div class="feature"><i class="fas fa-shower"></i> Salle de bain privée</div>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">15 000 FCFA</span>
+                                <span class="period">/ nuit</span>
+                            </div>
+                            <a href="reservation.html?type=Standard" class="btn btn-primary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card featured">
+                    <div class="room-image">
+                        <img src="luxe..jpg" alt="Chambre Luxe">
+                        <div class="room-badge luxe">Luxe</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Chambre Luxe</h3>
+                        <p class="room-description">Spacieuse et élégante, notre chambre luxe offre un grand lit king size, une TV écran plat, le Wi-Fi gratuit et une climatisation premium pour votre confort absolu.</p>
+                        <div class="room-features">
+                            <div class="feature"><i class="fas fa-bed"></i> Lit King Size</div>
+                            <div class="feature"><i class="fas fa-tv"></i> TV HD</div>
+                            <div class="feature"><i class="fas fa-wifi"></i> Wi-Fi haut débit</div>
+                            <div class="feature"><i class="fas fa-snowflake"></i> Climatisation</div>
+                            <div class="feature"><i class="fas fa-bath"></i> Salle de bain luxe</div>
+                            <div class="feature"><i class="fas fa-couch"></i> Coin salon</div>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">25 000 FCFA</span>
+                                <span class="period">/ nuit</span>
+                            </div>
+                            <a href="reservation.html?type=Luxe" class="btn btn-primary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rooms-info">
+                <p><i class="fas fa-info-circle"></i> Nous disposons de 15 chambres (5 chambres Standard numérotées CH-01 à CH-05, et 10 chambres Luxe numérotées CH-201 à CH-210)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Restauration -->
+    <section id="restauration" class="restaurant">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Restaurant</h2>
+                <div class="section-divider"></div>
+                <p>Une expérience culinaire authentique</p>
+            </div>
+            <div class="restaurant-content">
+                <div class="restaurant-info">
+                    <h3>Savourez nos délices</h3>
+                    <p>Notre restaurant vous propose une cuisine variée alliant saveurs locales et internationales. Profitez d'un cadre chaleureux et convivial pour vos repas.</p>
+                    <div class="restaurant-hours">
+                        <h4><i class="fas fa-clock"></i> Horaires d'ouverture</h4>
+                        <ul>
+                            <li><strong>Petit-déjeuner:</strong> 7h00 - 10h00</li>
+                            <li><strong>Déjeuner:</strong> 12h00 - 15h00</li>
+                            <li><strong>Dîner:</strong> 19h00 - 22h00</li>
+                        </ul>
+                    </div>
+                    <div class="restaurant-menu">
+                        <h4><i class="fas fa-utensils"></i> Notre carte</h4>
+                        <p>Plats locaux béninois, cuisine internationale, grillades, poissons frais, plats végétariens...</p>
+                        <p class="menu-highlight">Menu du jour disponible tous les jours à partir de 5 000 FCFA</p>
+                    </div>
+                </div>
+                <div class="restaurant-images">
+                    <div class="restaurant-img">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant">
+                    </div>
+                    <div class="restaurant-img">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Plats">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Services</h2>
+                <div class="section-divider"></div>
+                <p>Pour rendre votre séjour exceptionnel</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Wi-Fi Gratuit</h3>
+                    <p>Connexion internet haut débit gratuite dans tout l'hôtel</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Climatisation</h3>
+                    <p>Toutes nos chambres sont climatisées pour votre confort</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Blanchisserie</h3>
+                    <p>Service de blanchisserie rapide et de qualité</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Réception 24h/24</h3>
+                    <p>Notre équipe est à votre service jour et nuit</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Parking Sécurisé</h3>
+                    <p>Parking gratuit et surveillé pour nos clients</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-room-service"></i>
+                    </div>
+                    <h3>Room Service</h3>
+                    <p>Service en chambre disponible tous les jours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Tarifs -->
+    <section id="tarifs" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Tarifs</h2>
+                <div class="section-divider"></div>
+                <p>Des prix transparents et compétitifs</p>
+            </div>
+            <div class="pricing-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Type de Chambre</th>
+                            <th>Prix (FCFA)</th>
+                            <th>Description</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Type">
+                                <i class="fas fa-bed"></i> Standard
+                            </td>
+                            <td data-label="Prix">
+                                <strong>15 000 FCFA</strong> / nuit
+                            </td>
+                            <td data-label="Description">
+                                Confort, TV, Wi-Fi
+                            </td>
+                            <td data-label="Action">
+                                <a href="reservation.html?type=Standard" class="btn btn-small">Réserver</a>
+                            </td>
+                        </tr>
+                        <tr class="highlighted">
+                            <td data-label="Type">
+                                <i class="fas fa-crown"></i> Luxe
+                            </td>
+                            <td data-label="Prix">
+                                <strong>25 000 FCFA</strong> / nuit
+                            </td>
+                            <td data-label="Description">
+                                Grand lit, TV HD, Wi-Fi, Climatisation
+                            </td>
+                            <td data-label="Action">
+                                <a href="reservation.html?type=Luxe" class="btn btn-small">Réserver</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="pricing-notes">
+                <p><i class="fas fa-info-circle"></i> Tarifs dégressifs pour les séjours de plus de 7 nuits</p>
+                <p><i class="fas fa-credit-card"></i> Paiement sécurisé en ligne via Kikiapay (intégration à venir)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="galerie" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galerie Photos</h2>
+                <div class="section-divider"></div>
+                <p>Découvrez nos installations</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="gallery">
+                    <img src="standar.png" alt="standar">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="standar..png" alt="standar..">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="luxe.png" alt="luxe">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="luxe..jpg" alt="luxe..">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="luxe...jpg" alt="luxe...">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="luxe....jpg" alt="luxe....">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="luxe.....jpg" alt="luxe.....">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="logo.jpg" alt="logo">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0082.jpg" alt="IMG-20251116-WA0082">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0081.jpg" alt="IMG-20251116-WA0081">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0078.jpg" alt="IMG-20251116-WA0078">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0072.jpg" alt="IMG-20251116-WA0072">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="standa.png" alt="standa">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0068.jpg" alt="IMG-20251116-WA0068">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0044.jpg" alt="IMG-20251116-WA0044">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0033.jpg" alt="IMG-20251116-WA0033">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="IMG-20251116-WA0022.jpg" alt="IMG-20251116-WA0022">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="Gemini_Generated_Image_rq3uuhrq3uuhrq3u.png" alt="Gemini_Generated_Image_rq3uuhrq3uuhrq3u">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="Gemini_Generated_Image_e91p3ee91p3ee91p.png" alt="Gemini_Generated_Image_e91p3ee91p3ee91p">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="99120febe72070e8307ee621c1444698 (1).png" alt="99120febe72070e8307ee621c1444698 (1)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="7f388e012015609340f803bf5aff6f0b (1).png" alt="7f388e012015609340f803bf5aff6f0b (1)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="6d7e9c0c2950276826bb3c28fb6c5c57.png" alt="6d7e9c0c2950276826bb3c28fb6c5c57">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="5c15e1a58fb025d3eed2f92b610aa748 (1).png" alt="5c15e1a58fb025d3eed2f92b610aa748 (1)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="5bc0561b1ae4ae623033eb8713247e0f (2).png" alt="5bc0561b1ae4ae623033eb8713247e0f (2)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="3fd9cc76a648952e8f0056a92e34c0fd (1).png" alt="3fd9cc76a648952e8f0056a92e34c0fd (1)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-category="gallery">
+                    <img src="32679ef101ba8ea76dca582583083aeb (1).png" alt="32679ef101ba8ea76dca582583083aeb (1)">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contactez-nous</h2>
+                <div class="section-divider"></div>
+                <p>Nous sommes à votre écoute</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Ifangni, Ayétédjou<br>Non loin de l'école primaire publique</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+22992685330">+229 92 68 53 30</a></p>
+                            <p><a href="tel:+23409049278072">+234 0904 927 8072</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:contact@masuiteshotel.com">contact@masuiteshotel.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Réception ouverte 24h/24, 7j/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sujet">Sujet</label>
+                            <input type="text" id="sujet" name="sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                    <div id="formSuccess" class="form-message success" style="display: none;">
+                        <i class="fas fa-check-circle"></i> Merci ! Votre message a été envoyé avec succès.
+                    </div>
+                    <div id="formError" class="form-message error" style="display: none;">
+                        <i class="fas fa-exclamation-circle"></i> Une erreur s'est produite. Veuillez réessayer.
+                    </div>
+                </div>
+            </div>
+            <div class="map-container">
+                <h3>Nous trouver</h3>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0!2d2.6!3d6.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTQnMDAuMCJOIDLCsDM2JzAwLjAiRQ!5e0!3m2!1sfr!2sbj!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-hotel"></i> M&A Suites Hotel</h3>
+                    <p>Le confort et l'élégance à votre portée</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#chambres">Chambres</a></li>
+                        <li><a href="#restauration">Restauration</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="reservation.html">Réserver</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ifangni, Ayétédjou</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+22992685330">+229 92 68 53 30</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+23409049278072">+234 0904 927 8072</a></li>
+                        <li><i class="fas fa-envelope"></i> contact@masuiteshotel.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <!-- Administration section removed -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 M&A Suites Hotel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal Galerie -->
+    <div id="galleryModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
